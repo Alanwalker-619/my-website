@@ -12,7 +12,10 @@
       "Bash(npm install *)",
       "Bash(git init *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(rm -f .github/workflows/deploy.yml)",
+      "Bash(rmdir .github/workflows)",
+      "Bash(rmdir .github)"
     ]
   }
 }
